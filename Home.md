@@ -1,0 +1,1 @@
+- [next typescript](https://nextjs.org/learn/excel/typescript/setup)
